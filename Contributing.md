@@ -1,3 +1,4 @@
+###### Based on [/tg/'s contributing guide](https://github.com/tgstation/tgstation/blob/master/.github/CONTRIBUTING.md)
 # CONTRIBUTING
 
 ## Reporting Issues
